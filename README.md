@@ -4,11 +4,11 @@
 [![npm version](https://badge.fury.io/js/%40nubiia%2Fmcp-holded.svg)](https://www.npmjs.com/package/@nubiia/mcp-holded)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![codecov](https://codecov.io/gh/nubiia-dev/mcp-holded/branch/main/graph/badge.svg)](https://codecov.io/gh/nubiia-dev/mcp-holded)
-[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es)
+[![by Nubiia](https://img.shields.io/badge/by-Nubiia-6C4EE3)](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded#holded)
 
 A Model Context Protocol (MCP) server for the Holded API. This server lets AI assistants like Claude interact with Holded's invoicing, accounting, contacts, products, treasury, HR, time tracking and more.
 
-> Built and maintained by **[Nubiia](https://nubiia.es)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es)**.
+> Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded#holded)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/conectar-holded-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded)**.
 
 ## Features
 
@@ -286,11 +286,11 @@ For questions, issues, or feature requests:
 
 ## About Nubiia
 
-This MCP server is built and maintained by **[Nubiia](https://nubiia.es)**.
+This MCP server is built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded#holded)**.
 
-[Nubiia](https://nubiia.es) ayuda a empresas a **automatizar procesos e integrar sus herramientas con IA**: servidores MCP a medida, integraciones con [Holded](https://nubiia.es), Pipedrive y otros ERPs/CRMs, y agentes que conectan tus datos de negocio con asistentes como Claude. Este `@nubiia/mcp-holded` es un ejemplo open source de lo que hacemos.
+[Nubiia](https://nubiia.es) ayuda a empresas a **automatizar procesos e integrar sus herramientas con IA**: servidores MCP a medida, integraciones con [Holded](https://nubiia.es/conectar-holded-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded), Pipedrive y otros ERPs/CRMs, y agentes que conectan tus datos de negocio con asistentes como Claude. Este `@nubiia/mcp-holded` es un ejemplo open source de lo que hacemos.
 
-👉 ¿Quieres una integración o automatización con IA para tu negocio? **[nubiia.es](https://nubiia.es)** · ✉️ [hola@nubiia.es](mailto:hola@nubiia.es)
+👉 ¿Quieres una integración o automatización con IA para tu negocio? **[nubiia.es](https://nubiia.es/conectar-holded-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded)** · ✉️ [hola@nubiia.es](mailto:hola@nubiia.es)
 
 ## License
 
