@@ -10,6 +10,15 @@ A Model Context Protocol (MCP) server for the Holded API. This server lets AI as
 
 > Built and maintained by **[Nubiia](https://nubiia.es/open-source/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded#holded)** — automatización e integraciones con IA para negocios (MCP, Holded, Pipedrive y más). ¿Quieres algo así para tu empresa? Escríbenos en **[nubiia.es](https://nubiia.es/conectar-holded-con-ia/?utm_source=github&utm_medium=readme&utm_campaign=mcp-holded)**.
 
+## Try it on Glama
+
+[![nubiia-dev/mcp-holded MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-holded/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-holded)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-holded). From the listing you can:
+
+- browse its tools and check its quality score
+- test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
 ## Features
 
 This MCP server provides access to the Holded API v2 across all supported modules:
